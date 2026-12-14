@@ -1,0 +1,63 @@
+name: FindInFrame
+options:
+  deploymentTarget:
+    iOS: '18.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: complete
+    GENERATE_INFOPLIST_FILE: YES
+    TARGETED_DEVICE_FAMILY: '1'
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    INFOPLIST_KEY_UIRequiresFullScreen: YES
+    CODE_SIGN_STYLE: Automatic
+packages:
+  SAMKit:
+    url: https://github.com/john-rocky/SamKit
+    revision: e6e154cb86eafa56641a2997e806fedbc489dbf5
+targets:
+  FindInFrame:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/MobileSAM
+        excludes: [".cache", "README.md", ".gitattributes"]
+    dependencies:
+      - package: SAMKit
+        product: SAMKit
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.findinframe
+      INFOPLIST_KEY_CFBundleDisplayName: Find in Frame
+      INFOPLIST_KEY_NSCameraUsageDescription: Find and cut out objects on this iPhone. Camera frames stay on your device until you choose to share a cutout.
+  FindInFrameTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: FindInFrame
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.findinframe.tests
+  FindInFrameUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: FindInFrame
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.findinframe.uitests
+      TEST_TARGET_NAME: FindInFrame
+schemes:
+  FindInFrame:
+    build:
+      targets:
+        FindInFrame: all
+    test:
+      targets: [FindInFrameTests]
+  CameraRehearsal:
+    build:
+      targets:
+        FindInFrame: all
+    test:
+      targets: [FindInFrameUITests]

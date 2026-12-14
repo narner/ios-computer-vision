@@ -1,0 +1,14 @@
+{
+  "originHash" : "19d1000469ae65fffd20273eea0c97d89e5af1c168199d2398245f742ad096b0",
+  "pins" : [
+    {
+      "identity" : "samkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/john-rocky/SamKit",
+      "state" : {
+        "revision" : "e6e154cb86eafa56641a2997e806fedbc489dbf5"
+      }
+    }
+  ],
+  "version" : 3
+}

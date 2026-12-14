@@ -1,0 +1,120 @@
+name: CoreMLDemoSuite
+options:
+  deploymentTarget:
+    iOS: '18.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: complete
+    GENERATE_INFOPLIST_FILE: YES
+    TARGETED_DEVICE_FAMILY: '1'
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    CODE_SIGN_STYLE: Automatic
+targetTemplates:
+  Demo:
+    type: application
+    platform: iOS
+    sources: [Sources]
+targets:
+  ObjectDetection:
+    templates: [Demo]
+    sources:
+      - path: Media/detection.mp4
+        buildPhase: resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.detection
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEMO_DETECTION
+  RFDETRNano:
+    templates: [Demo]
+    sources:
+      - path: Media/detection.mp4
+        buildPhase: resources
+      - path: Models/Detection/RFDETRNano.mlpackage
+        buildPhase: sources
+      - path: Models/Detection/RFDETRNano.mlpackage.rfdetr.json
+        buildPhase: resources
+      - path: Models/APACHE-2.0.txt
+        buildPhase: resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.rfdetrnano
+      INFOPLIST_KEY_CFBundleDisplayName: RF-DETR Nano
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEMO_DETECTION DEMO_RFDETR
+      COREML_CODEGEN_LANGUAGE: None
+  DepthEstimation:
+    templates: [Demo]
+    sources:
+      - path: Media/depth.mp4
+        buildPhase: resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.depth
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEMO_DEPTH
+  SuperResolution:
+    templates: [Demo]
+    sources:
+      - path: Media/superResolution.mp4
+        buildPhase: resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.superresolution
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEMO_SUPER_RESOLUTION
+  CoreMLDemoTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: ObjectDetection
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.tests
+  SceneSegmentation:
+    templates: [Demo]
+    sources:
+      - path: Resources/Segmentation.xcassets
+      - path: Models/APACHE-2.0.txt
+        buildPhase: resources
+      - path: Media/segmentation.mp4
+        buildPhase: resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.segmentation
+      INFOPLIST_KEY_CFBundleDisplayName: Scene Segmentation
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEMO_SEGMENTATION
+  ImageTextMatching:
+    templates: [Demo]
+    sources:
+      - path: Resources/Matching.xcassets
+      - path: Media/matching.mp4
+        buildPhase: resources
+      - path: Models/CLIP/LICENSE.txt
+        buildPhase: resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coremldemo.matching
+      INFOPLIST_KEY_CFBundleDisplayName: Image–Text Matching
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEMO_MATCHING
+schemes:
+  RFDETRNano:
+    build:
+      targets:
+        RFDETRNano: all
+  ObjectDetection:
+    build:
+      targets:
+        ObjectDetection: all
+    test:
+      targets: [CoreMLDemoTests]
+  DepthEstimation:
+    build:
+      targets:
+        DepthEstimation: all
+  SuperResolution:
+    build:
+      targets:
+        SuperResolution: all
+  SceneSegmentation:
+    build:
+      targets:
+        SceneSegmentation: all
+  ImageTextMatching:
+    build:
+      targets:
+        ImageTextMatching: all

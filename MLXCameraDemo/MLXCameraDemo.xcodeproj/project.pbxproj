@@ -1,0 +1,600 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		29F1B6E5B45C5F3F362C71BD /* MLXVLM in Frameworks */ = {isa = PBXBuildFile; productRef = 16AA74C8C0CA1DA894580CF2 /* MLXVLM */; };
+		5B5D7099F7D74AACD44AE472 /* CameraDeviceSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09F2EF28B8A3C205A986106 /* CameraDeviceSmokeTests.swift */; };
+		734B6D9F6CF93C4683A12855 /* DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7B8F5B18C5B570C6549A13 /* DemoApp.swift */; };
+		73A2D42742DA37E0E12AEDF6 /* MLX in Frameworks */ = {isa = PBXBuildFile; productRef = 8C6FB9FF34BF9B7AE9F5A4A5 /* MLX */; };
+		80EA43026CD453ECB4C3BBAD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E9F615B74F777E9B40A09803 /* Assets.xcassets */; };
+		81A43229EC603A4581FD25AC /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 866E4BD097C93EDC8904BE28 /* MLXLMCommon */; };
+		A21643529CE833F2DD0C3C5E /* CameraDemoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1CBA5B47E3BA014AACB5B6 /* CameraDemoModel.swift */; };
+		AC33DC65FD581BF2A2F990AE /* VLMEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9337DDF62A889B5C3A15B1FE /* VLMEngine.swift */; };
+		C801BB9B661F273E333457F9 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D901990F9D696F795BD52B /* CameraService.swift */; };
+		D66C726C523B835570D797FD /* LiveAnswersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C52900716BE71275668E61DA /* LiveAnswersTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7C5CD6B04EAADDD7DAADEF59 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF3C39AB749EF913C89C5626 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5FAE7DB0230AAA583ACC0A4B;
+			remoteInfo = AskTheCamera;
+		};
+		B6720D956470FA8A0197445A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF3C39AB749EF913C89C5626 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5FAE7DB0230AAA583ACC0A4B;
+			remoteInfo = AskTheCamera;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2B7B8F5B18C5B570C6549A13 /* DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoApp.swift; sourceTree = "<group>"; };
+		4D4BD16D20E5DC0EB53BC65E /* AskTheCamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AskTheCamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6550FC68BE3CE087BEA8E8BC /* CameraDeviceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CameraDeviceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		65EA76E4F4B6B21A125C5B56 /* CameraDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CameraDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D1CBA5B47E3BA014AACB5B6 /* CameraDemoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraDemoModel.swift; sourceTree = "<group>"; };
+		9337DDF62A889B5C3A15B1FE /* VLMEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLMEngine.swift; sourceTree = "<group>"; };
+		98D901990F9D696F795BD52B /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		A09F2EF28B8A3C205A986106 /* CameraDeviceSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraDeviceSmokeTests.swift; sourceTree = "<group>"; };
+		C52900716BE71275668E61DA /* LiveAnswersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveAnswersTests.swift; sourceTree = "<group>"; };
+		E9F615B74F777E9B40A09803 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B64A4F162E0D7C63ACBCDCC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29F1B6E5B45C5F3F362C71BD /* MLXVLM in Frameworks */,
+				81A43229EC603A4581FD25AC /* MLXLMCommon in Frameworks */,
+				73A2D42742DA37E0E12AEDF6 /* MLX in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F9EC70F9245860D40B1A603 = {
+			isa = PBXGroup;
+			children = (
+				7960D1587890FA87A6BFFA81 /* Resources */,
+				DD1759DD2B12CD9ACC383475 /* Sources */,
+				551F36C85C252E3F341C1E0C /* Tests */,
+				CA4F778306B446FB4C800905 /* UITests */,
+				D4133A6C07C0D3CF9BB8823E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		551F36C85C252E3F341C1E0C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C52900716BE71275668E61DA /* LiveAnswersTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		7960D1587890FA87A6BFFA81 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E9F615B74F777E9B40A09803 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CA4F778306B446FB4C800905 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				A09F2EF28B8A3C205A986106 /* CameraDeviceSmokeTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D4133A6C07C0D3CF9BB8823E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4D4BD16D20E5DC0EB53BC65E /* AskTheCamera.app */,
+				65EA76E4F4B6B21A125C5B56 /* CameraDemoTests.xctest */,
+				6550FC68BE3CE087BEA8E8BC /* CameraDeviceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD1759DD2B12CD9ACC383475 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8D1CBA5B47E3BA014AACB5B6 /* CameraDemoModel.swift */,
+				98D901990F9D696F795BD52B /* CameraService.swift */,
+				2B7B8F5B18C5B570C6549A13 /* DemoApp.swift */,
+				9337DDF62A889B5C3A15B1FE /* VLMEngine.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5FAE7DB0230AAA583ACC0A4B /* AskTheCamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9BD4D188FB27DCC62F7056D /* Build configuration list for PBXNativeTarget "AskTheCamera" */;
+			buildPhases = (
+				12AE53910923A4C16C16223D /* Sources */,
+				B99A95CB7B5A47279BAD6E99 /* Resources */,
+				4B64A4F162E0D7C63ACBCDCC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AskTheCamera;
+			packageProductDependencies = (
+				16AA74C8C0CA1DA894580CF2 /* MLXVLM */,
+				866E4BD097C93EDC8904BE28 /* MLXLMCommon */,
+				8C6FB9FF34BF9B7AE9F5A4A5 /* MLX */,
+			);
+			productName = AskTheCamera;
+			productReference = 4D4BD16D20E5DC0EB53BC65E /* AskTheCamera.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8361FADCA3D8537C9003A2D8 /* CameraDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34A8D07A53F94D5960AA091C /* Build configuration list for PBXNativeTarget "CameraDemoTests" */;
+			buildPhases = (
+				35FC047E31E4CA53E9E7E5BE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9186143FB0320834BA045833 /* PBXTargetDependency */,
+			);
+			name = CameraDemoTests;
+			packageProductDependencies = (
+			);
+			productName = CameraDemoTests;
+			productReference = 65EA76E4F4B6B21A125C5B56 /* CameraDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E9FB69F32892ADDDC3D788D9 /* CameraDeviceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF24621D048CA79BF4731056 /* Build configuration list for PBXNativeTarget "CameraDeviceUITests" */;
+			buildPhases = (
+				F7E31666787673AC90409C60 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				481EAE9759811D13F9A0645F /* PBXTargetDependency */,
+			);
+			name = CameraDeviceUITests;
+			packageProductDependencies = (
+			);
+			productName = CameraDeviceUITests;
+			productReference = 6550FC68BE3CE087BEA8E8BC /* CameraDeviceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF3C39AB749EF913C89C5626 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					5FAE7DB0230AAA583ACC0A4B = {
+						ProvisioningStyle = Automatic;
+					};
+					8361FADCA3D8537C9003A2D8 = {
+						ProvisioningStyle = Automatic;
+					};
+					E9FB69F32892ADDDC3D788D9 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 5FAE7DB0230AAA583ACC0A4B;
+					};
+				};
+			};
+			buildConfigurationList = 87EC30FAB2D1068CC934FA4A /* Build configuration list for PBXProject "MLXCameraDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1F9EC70F9245860D40B1A603;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				38E9E4F30479CE91D3D540A8 /* XCRemoteSwiftPackageReference "mlx-swift" */,
+				545B3DDDF5337F406FD01EF4 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D4133A6C07C0D3CF9BB8823E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5FAE7DB0230AAA583ACC0A4B /* AskTheCamera */,
+				8361FADCA3D8537C9003A2D8 /* CameraDemoTests */,
+				E9FB69F32892ADDDC3D788D9 /* CameraDeviceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B99A95CB7B5A47279BAD6E99 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80EA43026CD453ECB4C3BBAD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12AE53910923A4C16C16223D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A21643529CE833F2DD0C3C5E /* CameraDemoModel.swift in Sources */,
+				C801BB9B661F273E333457F9 /* CameraService.swift in Sources */,
+				734B6D9F6CF93C4683A12855 /* DemoApp.swift in Sources */,
+				AC33DC65FD581BF2A2F990AE /* VLMEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35FC047E31E4CA53E9E7E5BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D66C726C523B835570D797FD /* LiveAnswersTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7E31666787673AC90409C60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B5D7099F7D74AACD44AE472 /* CameraDeviceSmokeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		481EAE9759811D13F9A0645F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5FAE7DB0230AAA583ACC0A4B /* AskTheCamera */;
+			targetProxy = B6720D956470FA8A0197445A /* PBXContainerItemProxy */;
+		};
+		9186143FB0320834BA045833 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5FAE7DB0230AAA583ACC0A4B /* AskTheCamera */;
+			targetProxy = 7C5CD6B04EAADDD7DAADEF59 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		039C9D15A2380A1C64680CA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicholasarner.mlxdemo.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AskTheCamera;
+			};
+			name = Debug;
+		};
+		9E16D90B0E074A5238527AF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CC16EB878D51F1379742C69D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicholasarner.mlxdemo.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AskTheCamera.app/AskTheCamera";
+			};
+			name = Debug;
+		};
+		D8DF2D17EA3557FF187288C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicholasarner.mlxdemo.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AskTheCamera;
+			};
+			name = Release;
+		};
+		ED2B99A6664C48435B578869 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Ask the Camera";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ask questions about the live camera view. Frames are analyzed on this iPhone and are not uploaded or saved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicholasarner.mlxdemo.camera;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F5ED5DA044199A1A7857C248 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Ask the Camera";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ask questions about the live camera view. Frames are analyzed on this iPhone and are not uploaded or saved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicholasarner.mlxdemo.camera;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F68F34802E4F564D98C9AE8C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicholasarner.mlxdemo.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AskTheCamera.app/AskTheCamera";
+			};
+			name = Release;
+		};
+		FD0657C40882DFFDAB19CCBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		34A8D07A53F94D5960AA091C /* Build configuration list for PBXNativeTarget "CameraDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC16EB878D51F1379742C69D /* Debug */,
+				F68F34802E4F564D98C9AE8C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		87EC30FAB2D1068CC934FA4A /* Build configuration list for PBXProject "MLXCameraDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E16D90B0E074A5238527AF4 /* Debug */,
+				FD0657C40882DFFDAB19CCBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A9BD4D188FB27DCC62F7056D /* Build configuration list for PBXNativeTarget "AskTheCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5ED5DA044199A1A7857C248 /* Debug */,
+				ED2B99A6664C48435B578869 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF24621D048CA79BF4731056 /* Build configuration list for PBXNativeTarget "CameraDeviceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				039C9D15A2380A1C64680CA7 /* Debug */,
+				D8DF2D17EA3557FF187288C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		38E9E4F30479CE91D3D540A8 /* XCRemoteSwiftPackageReference "mlx-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift";
+			requirement = {
+				kind = exactVersion;
+				version = 0.29.1;
+			};
+		};
+		545B3DDDF5337F406FD01EF4 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm";
+			requirement = {
+				kind = exactVersion;
+				version = 2.29.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		16AA74C8C0CA1DA894580CF2 /* MLXVLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 545B3DDDF5337F406FD01EF4 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXVLM;
+		};
+		866E4BD097C93EDC8904BE28 /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 545B3DDDF5337F406FD01EF4 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLMCommon;
+		};
+		8C6FB9FF34BF9B7AE9F5A4A5 /* MLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 38E9E4F30479CE91D3D540A8 /* XCRemoteSwiftPackageReference "mlx-swift" */;
+			productName = MLX;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CF3C39AB749EF913C89C5626 /* Project object */;
+}

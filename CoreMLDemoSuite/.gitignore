@@ -1,0 +1,8 @@
+Models/**/*.mlmodelc/
+Models/**/.cache/
+Models/Checkpoints/
+.venv/
+Models/MobileCLIP/
+build/
+Recordings/
+xcuserdata/

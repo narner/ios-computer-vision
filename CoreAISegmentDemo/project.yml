@@ -1,0 +1,43 @@
+name: CoreAISegmentDemo
+options:
+  deploymentTarget:
+    iOS: '27.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: complete
+    GENERATE_INFOPLIST_FILE: YES
+    TARGETED_DEVICE_FAMILY: '1'
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    # Every orientation is declared so Xcode's multitasking check passes; the app delegate
+    # in DemoApp.swift locks the UI to portrait, which the camera overlay is laid out for.
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+    CODE_SIGN_STYLE: Automatic
+packages:
+  CoreAIModels:
+    url: https://github.com/apple/coreai-models
+    revision: 52dbd93cb913c4327539ae0b80749e3ba9649538
+targets:
+  FindByNameCoreAI:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - path: Resources/Assets.xcassets
+      # Core AI bundle produced by Scripts/prepare-model.sh (not checked in).
+      - path: Resources/SAM3CoreAI
+        type: folder
+        optional: true
+    dependencies:
+      - package: CoreAIModels
+        product: CoreAISegmentation
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.coreaidemo.findbyname
+      INFOPLIST_KEY_CFBundleDisplayName: Find by Name
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      INFOPLIST_KEY_NSCameraUsageDescription: Find objects you name in the live camera view. Frames are analyzed on this iPhone and are not uploaded or saved.
+schemes:
+  FindByNameCoreAI:
+    build:
+      targets:
+        FindByNameCoreAI: all

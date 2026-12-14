@@ -1,0 +1,68 @@
+name: MLXCameraDemo
+options:
+  deploymentTarget:
+    iOS: '18.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: complete
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_UIRequiresFullScreen: YES
+    TARGETED_DEVICE_FAMILY: '1'
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    CODE_SIGN_STYLE: Automatic
+packages:
+  MLXSwiftLM:
+    url: https://github.com/ml-explore/mlx-swift-lm
+    exactVersion: 2.29.3
+  MLX:
+    url: https://github.com/ml-explore/mlx-swift
+    exactVersion: 0.29.1
+targets:
+  AskTheCamera:
+    type: application
+    platform: iOS
+    sources: [Sources, Resources]
+    dependencies:
+      - package: MLXSwiftLM
+        product: MLXVLM
+      - package: MLXSwiftLM
+        product: MLXLMCommon
+      - package: MLX
+        product: MLX
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.mlxdemo.camera
+      INFOPLIST_KEY_CFBundleDisplayName: Ask the Camera
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      INFOPLIST_KEY_NSCameraUsageDescription: Ask questions about the live camera view. Frames are analyzed on this iPhone and are not uploaded or saved.
+  CameraDemoTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: AskTheCamera
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.mlxdemo.tests
+  CameraDeviceUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: AskTheCamera
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nicholasarner.mlxdemo.uitests
+      TEST_TARGET_NAME: AskTheCamera
+schemes:
+  AskTheCamera:
+    build:
+      targets:
+        AskTheCamera: all
+    test:
+      targets: [CameraDemoTests]
+  CameraDeviceSmoke:
+    build:
+      targets:
+        AskTheCamera: all
+    test:
+      targets: [CameraDeviceUITests]
